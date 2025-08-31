@@ -1,0 +1,31 @@
+Migration:
+
+npx prisma migrate dev
+
+Iniciar Container Docker
+
+docker compose up -d
+ou
+docker compose up
+
+Parar Container Docker
+
+docker compose down
+
+Rodar API
+
+npm run start:dev
+
+Acessar em:
+localhost:3333/docs
+
+Tecnologias utilizadas:
+
+Node 
+Fastify
+Prisma
+Docker
+Typescript
+
+Integrante:
+Tiago Ferro RM558485
